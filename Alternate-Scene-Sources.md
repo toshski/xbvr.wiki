@@ -7,7 +7,7 @@ Alternate Scene Sources allows to match scene from one site with scenes from ano
 * Search for a scene based on the Alternate Site Url
 * The Scene card in the scene list display will icons/links for alternate sources.  This will also include links to Stashdb.
 * Sort scenes based on the most recently linked to another source.
-* Script attribute filters can check alternate sources for scripts
+* Has Script Download attribute filters can check alternate sources for scripts
 * Configurable matching rules, can be different for different sources
 * View scene detail from alternate source
 * Match multiple scenes to an XBVR scene, e.g. a POV/Voyeur or an Original/Remastered scene from the Alternate, may only match to a single scene on the main site
