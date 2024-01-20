@@ -1,4 +1,4 @@
-Alternate Scene Sources allows to match scene from one site with scenes from another site.  e.g. You might have configured scraping scenes from Sexbabesvr, but you have subscriptions to SLR or VRPorn and download from these. You can match the Sexbabesvr scenes on SLR or VRPorn with the scenes you scraped from Sexbabesvr.  This doesn't generate an extra scenes; instead, it establishes a link from the scenes scraped from Sexbabesvr to corresponding matches on other sites. 
+Alternate Scene Sources allows to matching scenes from one site with scenes from another site.  e.g. You might have configured scraping scenes from Sexbabesvr, but you have subscriptions to SLR or VRPorn and download from these. You can match the Sexbabesvr scenes on SLR or VRPorn with the scenes you scraped from Sexbabesvr.  This doesn't generate an extra scenes; instead, it establishes a link from the scenes scraped from Sexbabesvr to corresponding matches on other sites. 
 
 # Features
 * Filter scenes which are "Available from Alternate Sites".
