@@ -32,6 +32,17 @@ The following parameters can be modified for each site.
    * Boost factor for Complete Exact Title matches
    * Boost factor for individual words from the title matching
 * Release Date 
-   * Options for Do not match, Should Match, Must Match. Default Should match.
+   * Options for "**Should Match**", "**Do not**" and "**Must**". Default Should match.
    * Boost Factor for matches - default 2.
    * Match days prior or after the release date, e.g. where the release date is 30 prior and p to 5 days later. Default range 14 days prior and 7 days after.
+* Duration
+   * Note the duration boost value is 1 and does not appear to be able to be changed, set the boost value of other fields relative to the Duration boost of 1.
+   * Options for "**Should Match**", "**Do not**" and "**Must**". Default Should match.
+   * Minimum Duration, durations below this value will not be used in matching.  Useful to exclude Durations from Trailers.  Default 3.
+   * Lower/Upper Search Range, minute above or below considered a match (ignored is Must Match is set)
+* Cast
+   * Options for "**Should Match**", "**Do not**" and "**Must**". Default Should match.
+   * Boost Factor for matches - default 1.5.
+* Description
+   * Options for "**Should Match**", "**Do not**" and "**Must**". Default Should match.
+   * Boost Factor for matches - default 0.25.
