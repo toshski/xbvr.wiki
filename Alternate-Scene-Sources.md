@@ -66,13 +66,13 @@ There will inevitably there will be mismatches.  And success matching between si
 
 While Normal day to day matching of new scenes with standard default matching parameters may produce good results, initially matching all existing scenes may have more discrepancies, just more options to match scenes with.  If this is a problem and you don't want to manually address mismatches, you can set a start date and ignore old scenes.
 
-To ## manually address mismatches you can
+To manually address mismatches you can
 * For a new scene from an Alternate Source you can search for the correct scene and manually match to it
 * For scene that may never match e.g. some sites may create a compilation video that will never exist on the main site or the main site may have removed them such as VRConk did a while ago, you can
    * You can delete the match and it will never be rematched to another scene
    * You can create an XBVR scene, this is the same using the URL for the scene from the Alternate Site in Options / Create/Import Scene / Scrape a scene
 
-## If you consistently get mismatches, consider changing the matching parameters or consider not try at all.  If correcting mismatching is becoming more work than you are happy with, then don't set up an Alternate site. 
+If you consistently get mismatches, consider changing the matching parameters or consider not try at all.  If correcting mismatching is becoming more work than you are happy with, then don't set up an Alternate site. 
 
 # Suggested Matching Parameters
 I cannot possibly check how well matching works between different sites.  Communality contributions to this section are encouraged.  Note: the default parameters work well for many sites and don't need changing.  Also review a wide range of scenes, changing a parameter to fix one scene mismatch may work, but break other ones.  Deciding the best parameters should take some time-consuming analysis.
