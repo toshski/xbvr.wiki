@@ -73,7 +73,7 @@ While Normal day to day matching of new scenes with standard default matching pa
    * You can create an XBVR scene, this is the same using the URL for the scene from the Alternate Site in Options / Create/Import Scene / Scrape a scene
 
 ## Consistent Mismatches
-If you consistently get mismatches, consider changing the matching parameters or consider not try at all.  If correcting mismatching is becoming more work than you are happy with, then don't set up an Alternate site. 
+If you consistently get mismatches, consider changing the matching parameters or consider not trying to match at all.  If correcting mismatching is becoming more work than you are happy with, then don't set up an Alternate site. 
 
 # Suggested Matching Parameters
 I cannot possibly check how well matching works between different sites.  Communality contributions to this section are encouraged.  Note: the default parameters work well for many sites and don't need changing.  Also review a wide range of scenes, changing a parameter to fix one scene mismatch may work, but break other ones.  Deciding the best parameters should take some time-consuming analysis.
@@ -85,7 +85,6 @@ I cannot possibly check how well matching works between different sites.  Commun
 | CzechVR Sites | VRPorn             | Set Do not match on release date.  These are often quite a bit later and may not follow a pattern, eg 3 months after release |
 | NaughtyAmericaVR | VRPorn | You will need to set up a Custom Site for each NA sub-site on VRPorn, eg Thundercock, My Friends Hot Mum, PSE <br> Set Do not match on release date.  These are often quite a bit later and only select titles |
 | Tonight's Girlfriend | VRPorn | Set Do not match on release date.  These are often quite a bit later and only select titles |
-
 
 
 # Additional Notes:
