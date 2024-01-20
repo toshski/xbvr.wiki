@@ -5,7 +5,7 @@ Alternate Scene Sources allows to matching scenes from one site with scenes from
 * You can match from multiple alternate sources, e.g. SLR, VRPorn, POVR
 * File Matching will also match on filenames from the Alternate Site
 * Search for a scene based on the Alternate Site Url
-* The Scene card in the scene list display will icons/links for alternate sources.  This will also include links to Stashdb.
+* The Scene card in the scene list will display icons/links for alternate sources.  This will also include links to Stashdb.
 * Sort scenes based on the most recently linked to another source.
 * Has Script Download attribute filters can check alternate sources for scripts
 * Configurable matching rules, can be different for different sources
