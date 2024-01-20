@@ -18,7 +18,7 @@ To set up an Alternate Source for Scenes, create a new Custom Site and specify t
 # Match Parameters
 Scenes are matched from alternate sources with your XBVR scenes using the QuickFind search engine.  To understand more of the search functions, see https://github.com/xbapps/xbvr/wiki/Scene-Searching-in-XBVR.
 
-In most cases the search matching will work fairly well, but there are cases where a site can or should be modified to make better matches.  The following fields are used for matching:
+In most cases the default search matching parameters will work well without change, but there are cases where a site can or should be modified to make better matches.  The following fields are used for matching:
 * Title
 * Release Date
 * Duration
