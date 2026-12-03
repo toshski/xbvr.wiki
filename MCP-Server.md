@@ -86,7 +86,7 @@ env = { XBVR_TOKEN = "YOUR_TOKEN HERE" }
 * The MCP server uses the same filters available via the UI, so you can ask for scenes the Have Cuepoints.  You may need to prompt the AI to use them or it may write it's own SQL filter.
 * You can ask/suggest the AI to use a Saved Search (playlist) for Scenes and Actors.  This can often be better than the AI trying to work out what filters to use for complex request or write its own Sql syntax to filter the scenes
 * A xbvr_url field is available for Actors and Scenes that is a Url that will display that Actor or Scene in the XBVR Page
-* If you set a project in your AI tool for XBVR queries, you can setup instructions you should be considered on every query without have to keep repeating then, e.g. 
+* If you set a project in your AI tool for XBVR queries, you can setup instructions that should be considered every time you make a query without have to keep repeating then, e.g. 
 > * when displaying the scene title, make it a hyperlink using a link to the scene using the scenes xbvr_url
 > * when displaying the actor name, make it a hyperlink using a link to the actor using the actors xbvr_url
 > * when displaying the scenes site field, make it a hyperlink using the members_url field, if blank use the scene_url field
