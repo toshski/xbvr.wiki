@@ -24,8 +24,8 @@ Tools provided by the MCP Server for Ai tools are:
 | set_scene_ratings | Star ratings from 0 to 5 in half-star steps |
 | set_scene_tags | Add or remove tags |
 | match_file | Match a file record to a scene |
-| scan_volumes | Scan all volumes or one for new files |
-| scrape_sites | Run all scrapers or one |
+| scan_volumes | Scan all volumes or one specific volume for new files |
+| scrape_sites | Run all scrapers or one site|
 
 Note: you should be able to ask your AI tool what is currently available e.g.
 * can you get a list of tools from the XBVR MCP server
