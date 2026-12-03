@@ -90,6 +90,7 @@ env = { XBVR_TOKEN = "YOUR_TOKEN HERE" }
 > * when displaying the scene title, make it a hyperlink using a link to the scene using the scenes xbvr_url
 > * when displaying the actor name, make it a hyperlink using a link to the actor using the actors xbvr_url
 > * when displaying the scenes site field, make it a hyperlink using the members_url field, if blank use the scene_url field
+> * scene sort option added_desc, added_asc and the scene field added_date refer to when a File was added to a scene, not when the scene was added
 > * etc
 * The power of Ai means you don't have to be exact with what you ask but sometimes being more specific will help, e.g. if you ask for scenes with 3 actors, do you actually want 3 or more and a good example where you may want to remind it to try using the available scene attribute filters
 * When dealing with scenes, the added date is when a file was added to the scenes, created is when the scenes was added to XBVR. A good example about been specific
