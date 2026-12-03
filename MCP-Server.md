@@ -94,6 +94,10 @@ can you get me a list of the cuepoints data available using the description of t
 * "Actors with at least 5 available scenes and an average scene rating of 4 or higher."
 * "Scenes with cuepoints on site X that I haven't watched."
 * "Files with low bitrate that are still unmatched."
+* "Can you list actors with a cup size less than C"
+* "Can you scrape slr originals", "Now try DarkRoomVR"
+* "There should be a playlist for something like needs reviewing, can you find it and tell me what it selects" (I have a complex Saved Search for scenes I haven't reviewed)
+* "What scenes where created today for an Actor I have marked as a Favourite", after reviewing the list "Add a download tag to those scenes"
 
 For examples that are taking a while, I would cancel the query and add a hint like, check the scene filter valid bitrate
 
@@ -105,3 +109,4 @@ Server not responding
 * Restart the client after editing the config.
 * Test the endpoint from the client machine (curl http://host:9999/mcp).  If running it should just say Method not allowed, if you simply did a GET request.
 * Links in AI replies to scenes or actors are wrong, so set the Alternate Host URL under Options/Advanced/MCP Server to the reachable XBVR web address.
+* If using local Open Source Models, ensure the model has good tool and reasoning capabilities 
