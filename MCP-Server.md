@@ -38,6 +38,7 @@ To configure your MCP server options within XBVR go to Options/Advanced/MCP Serv
 * By default only Read Only tools are available when the MCP Server is enabled
 * If you enable Update Tools, you can still disable specific Update tools by putting in a comma separated list in the Disabled Update Tools input. To see the full list of available Update Tools, turn the Read Only Request switch off and on.
 * If the Host in links to Actors and Scenes provided by Ai are not accessible, you can override the Hostname:Port in the Alternate Host Xbvr Url input box
+* You can optionally enable Bearer Token Authentication, by default it is off. Your AI Tool configuration will need to pass an Authentication Header
 
 ## AI Tool
 Assuming your XBVR site is via http: rather than https:, you may not be able to configure the MCP server via you AI application's GUI and manually edit the configuration file.  You will probably need to ask Ai tool where it is, config locations vary by AI client.  For http the server will be run through npx, so you may need to install Node.js which include npx.  Example configuration
@@ -54,6 +55,18 @@ Mmerge into any existing mcpServers block. Claude Desktop → Settings → Devel
   }
 }
 ```
+With Authentication on
+```
+{
+  "mcpServers": {
+    "xbvr": {
+      "command": "npx",
+      "args": ["-y", "mcp-remote", "http://192.168.1.3:9999/mcp", "--header", "Authorization: Bearer ${XBVR_TOKEN}","--allow-http"],
+      "env": { "XBVR_TOKEN": "{Your Token Here}" }
+    }
+  }
+}
+```
 
 > ## ChatGPT (config.toml)
 ```
@@ -61,7 +74,13 @@ Mmerge into any existing mcpServers block. Claude Desktop → Settings → Devel
 command = "npx"
 args = ["-y", "mcp-remote", "http://192.168.1.3:9999/mcp", "--allow-http"]
 ```
-
+ChatGPT with Token
+```
+[mcp_servers.xbvr_docker_mcp]
+command = "npx"
+args = ["-y", "mcp-remote", "http://192.168.1.3:9999/mcp", "--header", "Authorization: Bearer ${XBVR_TOKEN}","--allow-http"]
+env = { XBVR_TOKEN = "YOUR_TOKEN HERE" }
+```
 # Hints
 * You should be able to ask your AI tool, what tools are available, what arguments can be accepted and what output fields you can ask for.  Context size in AI tools is a real limit to how much data they can process, so only fields you requested or ones the Ai tool may think are useful (based on your question) are returned.
 * The MCP server uses the same filters available via the UI, so you can ask for scenes the Have Cuepoints.  You may need to prompt the AI to use them or it may write it's own SQL filter.
