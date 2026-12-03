@@ -98,6 +98,7 @@ can you get me a list of the cuepoints data available using the description of t
 * "Can you scrape slr originals", "Now try DarkRoomVR"
 * "There should be a playlist for something like needs reviewing, can you find it and tell me what it selects" (I have a complex Saved Search for scenes I haven't reviewed)
 * "What scenes where created today for an Actor I have marked as a Favourite", after reviewing the list "Add a download tag to those scenes"
+* "Do a file scan on xbvr", a little time later... "are any files unmatched", "can you suggest matches", "all those matches look good, please match them"
 
 For examples that are taking a while, I would cancel the query and add a hint like, check the scene filter valid bitrate
 
