@@ -110,10 +110,10 @@ can you get me a list of the cuepoints data available using the description of t
 * If the /mcp endpoint has no authentication, so it shouldn't be exposed beyond the LAN
 
 # Examples
-* "Unwatched 4K scenes added in the last 30 days, newest first, 20 max."
-* "Actors with at least 5 available scenes and an average scene rating of 4 or higher."
-* "Scenes with cuepoints on site X that I haven't watched."
-* "Files with low bitrate that are still unmatched."
+* "List Unwatched 4K scenes added in the last 30 days, newest first, 20 max."
+* "List Actors with at least 5 available scenes and an average scene rating of 4 or higher."
+* "List Scenes with cuepoints on site X that I haven't watched."
+* "List Files with low bitrate that are still unmatched."
 * "Can you list actors with a cup size less than C"
 * "Can you scrape slr originals", "Now try DarkRoomVR"
 * "There should be a playlist for something like needs reviewing, can you find it and tell me what it selects" (I have a complex Saved Search for scenes I haven't reviewed)
